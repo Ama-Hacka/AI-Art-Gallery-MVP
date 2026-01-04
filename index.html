@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recreate Image with AI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>MAKE ART WITH AI</h1>
+        
+        <div class="previously-generated">
+            <h2>WHAT OTHERS MADE</h2>
+            <div id="previousImages" class="images-grid">
+                <p id="noImagesMsg">No images generated yet.</p>
+            </div>
+        </div>
+        
+        <div class="image-container">
+            
+        </div>
+        
+        <form id="imageForm">
+            <div class="form-group">
+                <input type="text" id="textInput" name="textInput" placeholder="Enter your prompt here..." required>
+            </div>
+            <button type="submit" id="submitBtn">Submit</button>
+            <button type="button" id="tryAgainBtn" style="display: none;">Try Again</button>
+        </form>
+    </div>
+    
+    <script type="module" src="script.js"></script>
+</body>
+</html>
